@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food UI Preview</title>
+
+    <!-- Correct font for navbar -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fff;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* ---------------- NAVBAR EXACT LIKE SCREENSHOT ---------------- */
+        .navbar {
+            height: 60px;
+            background: #ff7c74;
+            display: flex;
+            justify-content: space-between;
+            /* FIXED */
+            align-items: center;
+            padding: 0 60px;
+        }
+
+        .nav-left {
+            display: flex;
+            justify-content: center;
+            /* FIXED */
+            align-items: center;
+            gap: 65px;
+            /* MATCH screenshot spacing */
+            width: 100%;
+            /* makes menu items centered */
+        }
+
+        .nav-left a {
+            text-decoration: none;
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            color: #000;
+        }
+
+        .menu-icon img {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+            cursor: pointer;
+        }
+
+        /* ---------------- HERO SECTION EXACT LIKE SCREENSHOT ---------------- */
+        .hero {
+            display: flex;
+            height: calc(100vh - 60px);
+            width: 100%;
+        }
+
+        .hero-left {
+            width: 50%;
+            padding: 80px 60px;
+            background: linear-gradient(to right, #fff5a4, #ffd1d1);
+        }
+
+        .hero-left h1 {
+            font-size: 60px;
+            font-weight: 800;
+            letter-spacing: 5px;
+            margin-bottom: 25px;
+        }
+
+        .hero-left p {
+            width: 80%;
+            font-size: 17px;
+            line-height: 1.7;
+            margin-bottom: 50px;
+            color: #333;
+        }
+
+        .btn {
+            background: #ff7c74;
+            border: none;
+            padding: 14px 50px;
+            font-size: 17px;
+            cursor: pointer;
+            border-radius: 3px;
+            color: white;
+            font-weight: 600;
+        }
+
+        .hero-right {
+            width: 50%;
+        }
+
+        .hero-right img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .hero-left,
+            .hero-right {
+                width: 100%;
+            }
+
+            .hero-left h1 {
+                font-size: 45px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ---------------- NAVBAR ---------------- -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="#">Home</a>
+            <a href="#">Order</a>
+            <a href="#">Food</a>
+            <a href="#">Restaurant</a>
+            <a href="#">Testimonials</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="menu-icon">
+            <img src="images/menu-bar.png" alt="Menu Icon">
+        </div>
+    </nav>
+
+    <!-- ---------------- HERO SECTION ---------------- -->
+    <section class="hero">
+        <div class="hero-left">
+            <h1>LOREM IPSUM</h1>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamusid est vitae dolor rhoncus tristique.
+                Maecenas metus quam,rhoncus euismod lorem in, sollicitudin viverra eros. Donecdictum luctus quam ut
+                tristique. Curabitur nec faucibus purus.Quisque congue sem nec justo mollis, in tincidunt erat
+                pretium.Sed pulvinar, massa ac porta viverra.
+            </p>
+
+            <button class="btn">Click Me</button>
+        </div>
+
+        <div class="hero-right">
+            <img src="images/pexels-robin-stickel-70497.jpg" alt="Food Image">
+        </div>
+    </section>
+
+</body>
+
+</html>
